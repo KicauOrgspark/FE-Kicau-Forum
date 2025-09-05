@@ -1,0 +1,18 @@
+my-app/
+├─ .github/              # workflows CI/CD (optional)
+├─ public/               # static files (images, icons, fonts)
+├─ src/
+│  ├─ app/               # (Next.js App Router) pages, layouts, routes
+│  ├─ components/        # reusable UI components
+│  ├─ features/          # feature-based modules
+│  ├─ hooks/             # custom hooks
+│  ├─ lib/               # utils/helpers (date, fetcher, etc.)
+│  ├─ services/          # API calls / data fetching
+│  ├─ styles/            # global CSS/Tailwind setup
+│  ├─ types/             # global TypeScript types
+│  └─ context/           # React contexts (auth, theme, etc.)
+├─ .eslintrc.json        # linting config
+├─ .prettierrc           # code formatting
+├─ next.config.js        # Next.js config
+├─ package.json
+└─ tsconfig.json         # TypeScript config
